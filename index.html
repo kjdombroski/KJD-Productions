@@ -97,7 +97,7 @@
 
         .nav-links a:hover { color: #8da38d; }
 
-        /* HAMBURGER BUTTON */
+        /* HAMBURGER BUTTON — hidden on desktop */
         .hamburger {
             display: none;
             align-items: center;
@@ -129,7 +129,9 @@
             padding: 1rem 0;
         }
 
-        .mobile-menu.open { display: flex; }
+        .mobile-menu.open {
+            display: flex;
+        }
 
         .mobile-menu a {
             text-decoration: none;
@@ -142,8 +144,14 @@
             transition: color 0.3s, background 0.3s;
         }
 
-        .mobile-menu a:last-child { border-bottom: none; }
-        .mobile-menu a:hover { color: #8da38d; background: rgba(0,0,0,0.02); }
+        .mobile-menu a:last-child {
+            border-bottom: none;
+        }
+
+        .mobile-menu a:hover {
+            color: #8da38d;
+            background: rgba(0,0,0,0.02);
+        }
 
         /* MAIN LAYOUT */
         .main-container {
@@ -159,7 +167,7 @@
             color: var(--slate);
         }
 
-        /* TOP SPLIT */
+        /* TOP SPLIT (HERO & SERVICES) */
         .top-split {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -167,7 +175,9 @@
             margin-bottom: 6rem;
         }
 
-        #start-screen { scroll-margin-top: 130px; }
+        #start-screen {
+            scroll-margin-top: 130px;
+        }
 
         .hero-panel {
             background-color: var(--blush-hero);
@@ -222,7 +232,9 @@
         }
 
         /* WORKS SECTION */
-        #works { margin-bottom: 6rem; }
+        #works {
+            margin-bottom: 6rem;
+        }
 
         .works-grid {
             display: flex;
@@ -268,158 +280,6 @@
             letter-spacing: 0.5px;
         }
 
-        /* ===================== */
-        /* VOICE & DIALOGUE SECTION */
-        /* ===================== */
-        #voice {
-            margin-bottom: 6rem;
-        }
-
-        .audio-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.2rem;
-        }
-
-        .audio-card {
-            background: var(--white);
-            border-radius: 15px;
-            padding: 1.8rem 2rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-        }
-
-        /* PLAY / PAUSE BUTTON */
-        .play-btn {
-            flex-shrink: 0;
-            width: 48px;
-            height: 48px;
-            border-radius: 50%;
-            background-color: var(--blush-hero);
-            border: none;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background 0.3s, transform 0.2s;
-        }
-
-        .play-btn:hover {
-            background-color: #e0d3c8;
-            transform: scale(1.05);
-        }
-
-        .play-btn.playing {
-            background-color: #8da38d;
-        }
-
-        .play-btn svg {
-            width: 18px;
-            height: 18px;
-            fill: var(--slate);
-            margin-left: 2px; /* optical centering for play triangle */
-        }
-
-        .play-btn.playing svg {
-            fill: var(--white);
-            margin-left: 0;
-        }
-
-        /* CLIP INFO */
-        .audio-info {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .audio-meta {
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
-            margin-bottom: 0.3rem;
-        }
-
-        .audio-title {
-            font-family: 'Crimson Pro', serif;
-            font-size: 1.2rem;
-            color: #333;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .audio-category {
-            flex-shrink: 0;
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: #8da38d;
-            background: rgba(141, 163, 141, 0.12);
-            padding: 0.2rem 0.6rem;
-            border-radius: 20px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .audio-description {
-            font-size: 0.85rem;
-            color: #888;
-            margin-bottom: 0.8rem;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        /* SCRUBBER */
-        .audio-controls {
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
-        }
-
-        .scrubber-wrap {
-            flex: 1;
-            position: relative;
-            height: 4px;
-            background: #e8e8e8;
-            border-radius: 2px;
-            cursor: pointer;
-        }
-
-        .scrubber-fill {
-            height: 100%;
-            background: #8da38d;
-            border-radius: 2px;
-            width: 0%;
-            pointer-events: none;
-            transition: width 0.1s linear;
-        }
-
-        .scrubber-thumb {
-            position: absolute;
-            top: 50%;
-            left: 0%;
-            transform: translate(-50%, -50%);
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background: #5b6d5b;
-            pointer-events: none;
-            opacity: 0;
-            transition: opacity 0.2s;
-        }
-
-        .scrubber-wrap:hover .scrubber-thumb { opacity: 1; }
-
-        .audio-time {
-            font-size: 0.78rem;
-            color: #aaa;
-            white-space: nowrap;
-            font-variant-numeric: tabular-nums;
-            min-width: 70px;
-            text-align: right;
-        }
-
         /* ABOUT SECTION */
         #about {
             padding: 60px 20px;
@@ -439,7 +299,10 @@
             box-shadow: 0 8px 20px rgba(0,0,0,0.04);
         }
 
-        #about h2 { color: #333333; margin-bottom: 15px; }
+        #about h2 {
+            color: #333333;
+            margin-bottom: 15px;
+        }
 
         #about p {
             max-width: 600px;
@@ -449,7 +312,10 @@
         }
 
         /* CONTACT SECTION */
-        .contact-wrapper { display: flex; justify-content: center; }
+        .contact-wrapper {
+            display: flex;
+            justify-content: center;
+        }
 
         .contact-box {
             width: 100%;
@@ -473,6 +339,7 @@
         }
 
         input:focus, select:focus, textarea:focus {
+            outline: none;
             box-shadow: 0 0 0 2px rgba(74, 74, 74, 0.1);
         }
 
@@ -515,16 +382,12 @@
         }
 
         @media (max-width: 768px) {
-            html { scroll-padding-top: 100px; }
+            html { scroll-padding-top: 115px; }
             .nav-links { display: none; }
             .hamburger { display: flex; }
             nav { padding: 1rem 5%; }
             .logo-image { height: 140px; margin: -40px 0; }
             .main-container { padding-top: 95px; }
-            .audio-card { flex-wrap: wrap; gap: 1rem; }
-            .audio-info { width: 100%; }
-            .audio-description { white-space: normal; }
-            .audio-title { white-space: normal; }
         }
     </style>
 </head>
@@ -537,7 +400,6 @@
         <ul class="nav-links">
             <li><a href="index.html#services">Services</a></li>
             <li><a href="index.html#works">Works</a></li>
-            <li><a href="index.html#voice">Voice</a></li>
             <li><a href="index.html#about">About</a></li>
             <li><a href="client-guide.html">Guide</a></li>
             <li><a href="index.html#contact">Contact</a></li>
@@ -548,7 +410,6 @@
     <div class="mobile-menu" id="mobileMenu">
         <a href="index.html#services" class="mobile-nav-link">Services</a>
         <a href="index.html#works" class="mobile-nav-link">Works</a>
-        <a href="index.html#voice" class="mobile-nav-link">Voice</a>
         <a href="index.html#about" class="mobile-nav-link">About</a>
         <a href="client-guide.html" class="mobile-nav-link">Guide</a>
         <a href="index.html#contact" class="mobile-nav-link">Contact</a>
@@ -586,80 +447,151 @@
 
         <section id="works">
             <h2>Works</h2>
-            <!-- Populated automatically by the `works` array in the script below -->
-            <div class="works-grid" id="works-grid"></div>
-        </section>
+            <div class="works-grid">
 
-        <!-- ===================== -->
-        <!-- VOICE & DIALOGUE SECTION -->
-        <!-- Replace the src values with your actual audio file paths -->
-        <!-- ===================== -->
-        <section id="voice">
-            <h2>Voice & Dialogue</h2>
-            <div class="audio-list">
+                <a href="https://open.spotify.com/album/2N91LUy5hEf81hVSK0fxcQ?si=OEXunQlqRJi3FiuOVr8ilQ" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Masha and the Fam_New Normal.jpg" alt="New Normal single art">
+                    <strong>New Normal</strong>
+                    <span class="role-tag">Recording Engineer, Mixing Engineer, and Co-Producer</span>
+                </a>
+                
+                 <a href="https://open.spotify.com/track/0fLqN52xlpTIFNpiJNVI3C?si=5163332714a8427a" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="WD_White Noise_Single.jpg" alt="White Noise single art">
+                    <strong>White Noise</strong>
+                    <span class="role-tag">Recording and Mixing Engineer</span>
+                </a>
 
-                <div class="audio-card">
-                    <audio preload="none" src="your-clip-1.mp3"></audio>
-                    <button class="play-btn" aria-label="Play">
-                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
-                    </button>
-                    <div class="audio-info">
-                        <div class="audio-meta">
-                            <span class="audio-title">Clip Title Here</span>
-                            <span class="audio-category">Commercial</span>
-                        </div>
-                        <div class="audio-description">Brief description of the project, tone, and your role.</div>
-                        <div class="audio-controls">
-                            <div class="scrubber-wrap">
-                                <div class="scrubber-fill"></div>
-                                <div class="scrubber-thumb"></div>
-                            </div>
-                            <span class="audio-time">0:00 / 0:00</span>
-                        </div>
-                    </div>
-                </div>
+                 <a href="https://open.spotify.com/album/2N91LUy5hEf81hVSK0fxcQ?si=OEXunQlqRJi3FiuOVr8ilQ" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Masha and the Fam_No Smoke No Mirrors.jpg" alt="No Smoke No Mirrors single art">
+                    <strong>No Smoke No Mirrors</strong>
+                    <span class="role-tag">Recording Engineer, Mixing Engineer, and Producer</span>
+                </a>
+                
+                <a href="https://open.spotify.com/album/6D0xHdvO6aOfFrmM1kBzGa?si=AqDcj1gLSSiZws22gwfCfw" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="WD_Burning Out_Single.jpg" alt="Burning Out single art">
+                    <strong>Burning Out</strong>
+                    <span class="role-tag">Recording and Mixing Engineer</span>
+                </a>
 
-                <div class="audio-card">
-                    <audio preload="none" src="your-clip-2.mp3"></audio>
-                    <button class="play-btn" aria-label="Play">
-                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
-                    </button>
-                    <div class="audio-info">
-                        <div class="audio-meta">
-                            <span class="audio-title">Clip Title Here</span>
-                            <span class="audio-category">Narrative</span>
-                        </div>
-                        <div class="audio-description">Brief description of the project, tone, and your role.</div>
-                        <div class="audio-controls">
-                            <div class="scrubber-wrap">
-                                <div class="scrubber-fill"></div>
-                                <div class="scrubber-thumb"></div>
-                            </div>
-                            <span class="audio-time">0:00 / 0:00</span>
-                        </div>
-                    </div>
-                </div>
+                <a href="https://open.spotify.com/album/2Be4V0PwuFPkmdJpaABr62?si=Fi6dMoa8RTWO2SiyFJ-Plw" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="South Side Symphony The Live Mixtape.jpg" alt="South Side Symphony: The Live Mixtape album art">
+                    <strong>South Side Symphony: The Live Mixtape</strong>
+                    <span class="role-tag">Recording and Mixing Engineer</span>
+                </a>
 
-                <div class="audio-card">
-                    <audio preload="none" src="your-clip-3.mp3"></audio>
-                    <button class="play-btn" aria-label="Play">
-                        <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
-                    </button>
-                    <div class="audio-info">
-                        <div class="audio-meta">
-                            <span class="audio-title">Clip Title Here</span>
-                            <span class="audio-category">Dialogue</span>
-                        </div>
-                        <div class="audio-description">Brief description of the project, tone, and your role.</div>
-                        <div class="audio-controls">
-                            <div class="scrubber-wrap">
-                                <div class="scrubber-fill"></div>
-                                <div class="scrubber-thumb"></div>
-                            </div>
-                            <span class="audio-time">0:00 / 0:00</span>
-                        </div>
-                    </div>
-                </div>
+                <a href="https://open.spotify.com/track/2oCcvfASJ81PNGNpdPOYwL?si=f2fc566e0b594d34" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ruby Layne & The Wicked Divine-Not Yours-Single.jpg" alt="Not Yours single art">
+                    <strong>Not Yours</strong>
+                    <span class="role-tag">Recording Engineer, Mixing Engineer, Mastering Engineer, and Producer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/3BQt2GSMi24HgpQnmwwp39?si=91a2b27cb8254675" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Masha and the Fam-Gold Guns Girls (feat. Athan Hilaki).jpg" alt="Gold Guns Girls single art">
+                    <strong>Gold Guns Girls</strong>
+                    <span class="role-tag">Mastering Engineer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/7CfbTxLZwaCYwvLcGebMx3?si=ea198591e4434b26" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata_Greetings from Echo Park.jpg" alt="Greetings from Echo Park album art">
+                    <strong>a Knack for Overthinking</strong>
+                    <span class="role-tag">Recording Engineer and Producer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/4LrWxEW9PSZqeYfKPhsTF3?si=405695adead94059" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata_Greetings from Echo Park.jpg" alt="Greetings from Echo Park album art">
+                    <strong>if you ever leave long island</strong>
+                    <span class="role-tag">Recording Engineer, Mixing Engineer, and Producer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/02YZ67Q4VPzGNlSfxEL9vz?si=5aad1692ab1c4973" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata_Greetings from Echo Park.jpg" alt="Greetings from Echo Park album art">
+                    <strong>He's My Man</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/78Hfzql1iYz0X9pO0hNzbf?si=5b1f6e61711d4e6f" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata_Greetings from Echo Park.jpg" alt="Greetings from Echo Park album art">
+                    <strong>QUEER American DREAM</strong>
+                    <span class="role-tag">Recording Engineer-Vocals, Guitars, and Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/2b2V2GcoIPF23KEGr10Zni?si=56b4abcf31d94f47" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata_Greetings from Echo Park.jpg" alt="Greetings from Echo Park album art">
+                    <strong>HOWL (Protest Song)</strong>
+                    <span class="role-tag">Recording Engineer, Mixing Engineer and Producer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/5hEmsRHCuhKbDmTbwRZZ7C?si=c7b39563dc944645" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata_Greetings from Echo Park.jpg" alt="Greetings from Echo Park album art">
+                    <strong>Queer Love Outlaw</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/42ClFiTLsuBjqTyWLQcshB?si=3f6760ccdf27476c" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Dustee Sound_On Your Skin.png" alt="On Your Skin album art">
+                    <strong>On Your Skin (Undegradable)</strong>
+                    <span class="role-tag">Recording Engineer, Mixing Engineer, and Producer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/6NMjextyIO1EN9dFLT59sd?si=f9a96124daab4c4c" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-This Machine Kills Transphobia-EP.jpg" alt="This Machine Kills Transphobia EP art">
+                    <strong>The Truth The Life The Way</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/1WAEdqLpXFWe3SvytiKlA4?si=14d40c900c254b3a" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-This Machine Kills Transphobia-EP.jpg" alt="This Machine Kills Transphobia EP art">
+                    <strong>Queers to the Front</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/7qC1JzwRxNDvwQnJhyyOGn?si=17fb70c432044319" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-This Machine Kills Transphobia-EP.jpg" alt="This Machine Kills Transphobia EP art">
+                    <strong>Burn the Cis-Tem (This Machine Kills Transphobia)</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/2NGHjoPkiRoRKlpdFDcSTy?si=443606122b2a4131" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-This Machine Kills Transphobia-EP.jpg" alt="This Machine Kills Transphobia EP art">
+                    <strong>TFT</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/4Pfl6fpx35Cghsn4H7RuLk?si=b5ca9748a20a48e2" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-This Machine Kills Transphobia-EP.jpg" alt="This Machine Kills Transphobia EP art">
+                    <strong>What's With Straight Dudes Claiming They're Straight</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/6Hyj1EHWQiF4T21U6Q4fhk?si=5abbf31501014995" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-This Machine Kills Transphobia-EP.jpg" alt="This Machine Kills Transphobia EP art">
+                    <strong>Saturn Is Returning</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/3juWQG4csmURwXso3jKKXZ?si=609e1c681b0642e5" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-Hold On, Hold On You Belong.jpg" alt="Hold On You Belong single art">
+                    <strong>HOLD ON YOU BELONG</strong>
+                    <span class="role-tag">Recording and Mixing Engineer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/1f4HxVDgB67dz4kQddUPiI?si=16c81823780648b8" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Ryan Cassata-WE MARCH (Stronger Together).jpg" alt="WE MARCH single art">
+                    <strong>WE MARCH (Stronger Together)</strong>
+                    <span class="role-tag">Recording Engineer-Drums</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/4Y4zYTt9aOUBmbFvYQmAGy?si=3f1e9283dbab4597" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Masha_AfterDark.jpg" alt="After Dark album art">
+                    <strong>What I Want</strong>
+                    <span class="role-tag">Songwriter, Recording Engineer, and Mixing Engineer</span>
+                </a>
+
+                <a href="https://open.spotify.com/track/7E4CgyAYJb0VcNiAWBjR6z?si=a6077b208526450c" target="_blank" rel="noopener noreferrer" class="work-item">
+                    <img src="Masha_AfterDark.jpg" alt="After Dark album art">
+                    <strong>2 Am</strong>
+                    <span class="role-tag">Recording and Mixing Engineer</span>
+                </a>
 
             </div>
         </section>
@@ -723,6 +655,7 @@
             hamburger.innerHTML = hamburger.classList.contains('open') ? '&#10005;' : '&#9776;';
         });
 
+        // Close mobile menu when a link is tapped
         document.querySelectorAll('.mobile-nav-link').forEach(link => {
             link.addEventListener('click', () => {
                 hamburger.classList.remove('open');
@@ -731,260 +664,27 @@
             });
         });
 
-        // =================================================================
-        // WORKS DATA
-        // To add a new release: copy one of the objects below, paste it as
-        // a new entry (anywhere in the array — newest first is a nice
-        // convention but not required), and fill in your own values:
-        //   title  -> track/release name shown in bold
-        //   role   -> your credited role, shown beneath the title
-        //   image  -> filename of the album art (must be uploaded alongside index.html)
-        //   alt    -> short alt text describing the artwork, for accessibility/SEO
-        //   link   -> the Spotify (or other) URL the card opens on click
-        // No other part of the page needs to change — the card is built
-        // and inserted automatically.
-        // =================================================================
-        const works = [
-            {
-                title: "South Side Symphony: The Live Mixtape",
-                role: "Recording and Mixing Engineer",
-                image: "South Side Symphony The Live Mixtape.jpg",
-                alt: "South Side Symphony: The Live Mixtape album art",
-                link: "https://open.spotify.com/album/2Be4V0PwuFPkmdJpaABr62?si=Fi6dMoa8RTWO2SiyFJ-Plw"
-            },
-            {
-                title: "Not Yours",
-                role: "Recording Engineer, Mixing Engineer, Mastering Engineer, and Producer",
-                image: "Ruby Layne & The Wicked Divine-Not Yours-Single.jpg",
-                alt: "Not Yours single art",
-                link: "https://open.spotify.com/track/2oCcvfASJ81PNGNpdPOYwL?si=f2fc566e0b594d34"
-            },
-            {
-                title: "Gold Guns Girls",
-                role: "Mastering Engineer",
-                image: "Masha and the Fam-Gold Guns Girls (feat. Athan Hilaki).jpg",
-                alt: "Gold Guns Girls single art",
-                link: "https://open.spotify.com/track/3BQt2GSMi24HgpQnmwwp39?si=91a2b27cb8254675"
-            },
-            {
-                title: "a Knack for Overthinking",
-                role: "Recording Engineer and Producer",
-                image: "Ryan Cassata_Greetings from Echo Park.jpg",
-                alt: "Greetings from Echo Park album art",
-                link: "https://open.spotify.com/track/7CfbTxLZwaCYwvLcGebMx3?si=ea198591e4434b26"
-            },
-            {
-                title: "if you ever leave long island",
-                role: "Recording Engineer, Mixing Engineer, and Producer",
-                image: "Ryan Cassata_Greetings from Echo Park.jpg",
-                alt: "Greetings from Echo Park album art",
-                link: "https://open.spotify.com/track/4LrWxEW9PSZqeYfKPhsTF3?si=405695adead94059"
-            },
-            {
-                title: "He's My Man",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata_Greetings from Echo Park.jpg",
-                alt: "Greetings from Echo Park album art",
-                link: "https://open.spotify.com/track/02YZ67Q4VPzGNlSfxEL9vz?si=5aad1692ab1c4973"
-            },
-            {
-                title: "QUEER American DREAM",
-                role: "Recording Engineer-Vocals, Guitars, and Drums",
-                image: "Ryan Cassata_Greetings from Echo Park.jpg",
-                alt: "Greetings from Echo Park album art",
-                link: "https://open.spotify.com/track/78Hfzql1iYz0X9pO0hNzbf?si=5b1f6e61711d4e6f"
-            },
-            {
-                title: "HOWL (Protest Song)",
-                role: "Recording Engineer, Mixing Engineer and Producer",
-                image: "Ryan Cassata_Greetings from Echo Park.jpg",
-                alt: "Greetings from Echo Park album art",
-                link: "https://open.spotify.com/track/2b2V2GcoIPF23KEGr10Zni?si=56b4abcf31d94f47"
-            },
-            {
-                title: "Queer Love Outlaw",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata_Greetings from Echo Park.jpg",
-                alt: "Greetings from Echo Park album art",
-                link: "https://open.spotify.com/track/5hEmsRHCuhKbDmTbwRZZ7C?si=c7b39563dc944645"
-            },
-            {
-                title: "On Your Skin (Undegradable)",
-                role: "Recording Engineer, Mixing Engineer, and Producer",
-                image: "Dustee Sound_On Your Skin.png",
-                alt: "On Your Skin album art",
-                link: "https://open.spotify.com/track/42ClFiTLsuBjqTyWLQcshB?si=3f6760ccdf27476c"
-            },
-            {
-                title: "The Truth The Life The Way",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata-This Machine Kills Transphobia-EP.jpg",
-                alt: "This Machine Kills Transphobia EP art",
-                link: "https://open.spotify.com/track/6NMjextyIO1EN9dFLT59sd?si=f9a96124daab4c4c"
-            },
-            {
-                title: "Queers to the Front",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata-This Machine Kills Transphobia-EP.jpg",
-                alt: "This Machine Kills Transphobia EP art",
-                link: "https://open.spotify.com/track/1WAEdqLpXFWe3SvytiKlA4?si=14d40c900c254b3a"
-            },
-            {
-                title: "Burn the Cis-Tem (This Machine Kills Transphobia)",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata-This Machine Kills Transphobia-EP.jpg",
-                alt: "This Machine Kills Transphobia EP art",
-                link: "https://open.spotify.com/track/7qC1JzwRxNDvwQnJhyyOGn?si=17fb70c432044319"
-            },
-            {
-                title: "TFT",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata-This Machine Kills Transphobia-EP.jpg",
-                alt: "This Machine Kills Transphobia EP art",
-                link: "https://open.spotify.com/track/2NGHjoPkiRoRKlpdFDcSTy?si=443606122b2a4131"
-            },
-            {
-                title: "What's With Straight Dudes Claiming They're Straight",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata-This Machine Kills Transphobia-EP.jpg",
-                alt: "This Machine Kills Transphobia EP art",
-                link: "https://open.spotify.com/track/4Pfl6fpx35Cghsn4H7RuLk?si=b5ca9748a20a48e2"
-            },
-            {
-                title: "Saturn Is Returning",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata-This Machine Kills Transphobia-EP.jpg",
-                alt: "This Machine Kills Transphobia EP art",
-                link: "https://open.spotify.com/track/6Hyj1EHWQiF4T21U6Q4fhk?si=5abbf31501014995"
-            },
-            {
-                title: "HOLD ON YOU BELONG",
-                role: "Recording and Mixing Engineer",
-                image: "Ryan Cassata-Hold On, Hold On You Belong.jpg",
-                alt: "Hold On You Belong single art",
-                link: "https://open.spotify.com/track/3juWQG4csmURwXso3jKKXZ?si=609e1c681b0642e5"
-            },
-            {
-                title: "WE MARCH (Stronger Together)",
-                role: "Recording Engineer-Drums",
-                image: "Ryan Cassata-WE MARCH (Stronger Together).jpg",
-                alt: "WE MARCH single art",
-                link: "https://open.spotify.com/track/1f4HxVDgB67dz4kQddUPiI?si=16c81823780648b8"
-            },
-            {
-                title: "What I Want",
-                role: "Songwriter, Recording Engineer, and Mixing Engineer",
-                image: "Masha_AfterDark.jpg",
-                alt: "After Dark album art",
-                link: "https://open.spotify.com/track/4Y4zYTt9aOUBmbFvYQmAGy?si=3f1e9283dbab4597"
-            },
-            {
-                title: "2 Am",
-                role: "Recording and Mixing Engineer",
-                image: "Masha_AfterDark.jpg",
-                alt: "After Dark album art",
-                link: "https://open.spotify.com/track/7E4CgyAYJb0VcNiAWBjR6z?si=a6077b208526450c"
-            }
-        ];
-
-        function renderWorks() {
-            const grid = document.getElementById('works-grid');
-            grid.innerHTML = works.map(w => `
-                <a href="${w.link}" target="_blank" rel="noopener noreferrer" class="work-item">
-                    <img src="${w.image}" alt="${w.alt}">
-                    <strong>${w.title}</strong>
-                    <span class="role-tag">${w.role}</span>
-                </a>
-            `).join('');
-        }
-        renderWorks();
-
-        // AUDIO PLAYER
-        const PLAY_ICON = '<svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>';
-        const PAUSE_ICON = '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg>';
-
-        function formatTime(secs) {
-            if (isNaN(secs)) return '0:00';
-            const m = Math.floor(secs / 60);
-            const s = Math.floor(secs % 60);
-            return `${m}:${s.toString().padStart(2, '0')}`;
-        }
-
-        let currentAudio = null;
-        let currentBtn = null;
-
-        document.querySelectorAll('.audio-card').forEach(card => {
-            const audio = card.querySelector('audio');
-            const btn = card.querySelector('.play-btn');
-            const fill = card.querySelector('.scrubber-fill');
-            const thumb = card.querySelector('.scrubber-thumb');
-            const scrubber = card.querySelector('.scrubber-wrap');
-            const timeDisplay = card.querySelector('.audio-time');
-
-            audio.addEventListener('loadedmetadata', () => {
-                timeDisplay.textContent = `0:00 / ${formatTime(audio.duration)}`;
-            });
-
-            audio.addEventListener('timeupdate', () => {
-                const pct = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
-                fill.style.width = `${pct}%`;
-                thumb.style.left = `${pct}%`;
-                timeDisplay.textContent = `${formatTime(audio.currentTime)} / ${formatTime(audio.duration)}`;
-            });
-
-            audio.addEventListener('ended', () => {
-                btn.classList.remove('playing');
-                btn.innerHTML = PLAY_ICON;
-                fill.style.width = '0%';
-                thumb.style.left = '0%';
-                timeDisplay.textContent = `0:00 / ${formatTime(audio.duration)}`;
-                currentAudio = null;
-                currentBtn = null;
-            });
-
-            btn.addEventListener('click', () => {
-                if (currentAudio && currentAudio !== audio) {
-                    currentAudio.pause();
-                    currentBtn.classList.remove('playing');
-                    currentBtn.innerHTML = PLAY_ICON;
-                }
-                if (audio.paused) {
-                    audio.play();
-                    btn.classList.add('playing');
-                    btn.innerHTML = PAUSE_ICON;
-                    currentAudio = audio;
-                    currentBtn = btn;
-                } else {
-                    audio.pause();
-                    btn.classList.remove('playing');
-                    btn.innerHTML = PLAY_ICON;
-                    currentAudio = null;
-                    currentBtn = null;
-                }
-            });
-
-            scrubber.addEventListener('click', (e) => {
-                const rect = scrubber.getBoundingClientRect();
-                const pct = (e.clientX - rect.left) / rect.width;
-                audio.currentTime = pct * audio.duration;
-            });
-        });
-
-        // SCROLL LOGIC
+        // Compute the minimum scroll position — top of services section
         function getMinScroll() {
             const services = document.getElementById('services');
             return services.getBoundingClientRect().top + window.scrollY - 130;
         }
 
+        // 1. IMMEDIATE JUMP ON PAGE LOAD (FIX FOR GUIDE -> CONTACT)
         if (window.location.hash) {
             document.documentElement.style.scrollBehavior = 'auto';
-            const target = document.querySelector(window.location.hash);
+            const hash = window.location.hash;
+            const target = document.querySelector(hash);
             if (target) {
-                window.scrollTo(0, target.getBoundingClientRect().top + window.scrollY - 130);
+                const offsetPosition = target.getBoundingClientRect().top + window.scrollY - 130;
+                window.scrollTo(0, offsetPosition);
             }
-            setTimeout(() => { document.documentElement.style.scrollBehavior = 'smooth'; }, 10);
+            setTimeout(() => {
+                document.documentElement.style.scrollBehavior = 'smooth';
+            }, 10);
         }
 
+        // 2. LOGO LINK SMART SCROLL — desktop only
         document.querySelector('.logo-link').addEventListener('click', function(e) {
             if (window.location.pathname === '/' || window.location.pathname.includes('index.html')) {
                 if (!isMobile()) {
@@ -995,9 +695,11 @@
                     const distance = targetPosition - startPosition;
                     const duration = 800;
                     let start = null;
+
                     function easeOutExpo(t, b, c, d) {
                         return (t === d) ? b + c : c * (-Math.pow(2, -10 * t / d) + 1) + b;
                     }
+
                     function animation(currentTime) {
                         if (start === null) start = currentTime;
                         const timeElapsed = currentTime - start;
@@ -1015,10 +717,13 @@
             }
         });
 
+        // 3. SET INITIAL PAGE POSITION ON LOAD — desktop only
         if (!window.location.hash && !isMobile()) {
             document.documentElement.style.scrollBehavior = 'auto';
             window.scrollTo(0, getMinScroll());
-            setTimeout(() => { document.documentElement.style.scrollBehavior = 'smooth'; }, 10);
+            setTimeout(() => {
+                document.documentElement.style.scrollBehavior = 'smooth';
+            }, 10);
         }
     </script>
 
