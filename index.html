@@ -1,22 +1,98 @@
-/* Fixed frame: size, rounded corners and shadow never change; only the artwork zooms inside it */
-.work-art {
-    display: inline-block;
-    width: 100%;
-    border-radius: 12px;
-    overflow: hidden;
-    isolation: isolate;
-    box-shadow: 0 15px 35px rgba(0,0,0,0.06);
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T637335G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
 
-.work-item img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-    background: #e0e0e0;
-    transition: transform 0.3s ease;
-}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KJD Productions — Professional audio engineering based in Los Angeles. Specializing in high-fidelity recording, mixing, mastering, and production.">
 
-@media (hover: hover) and (pointer: fine) {
-    .work-art:hover img { transform: scale(1.02); }
-}
+    <meta property="og:title" content="KJD Productions | Professional Audio Engineering">
+    <meta property="og:description" content="Based in Los Angeles, I specialize in high-fidelity recording and mixing. Let's make your next release your best one.">
+    <meta property="og:image" content="https://kjdproductions.com/KJDProductions_Site_LOGO_nowatermark.png">
+    <meta property="og:url" content="https://kjdproductions.com">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="KJD Productions | Professional Audio Engineering">
+    <meta name="twitter:description" content="Professional mixing and recording services based in Los Angeles.">
+    <meta name="twitter:image" content="https://kjdproductions.com/KJDProductions_Site_LOGO_nowatermark.png">
+
+    <title>KJD Productions | Professional Audio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-gray: #F7F7F7;
+            --blush-hero: #EFE6DD;
+            --sage-contact: #AEC0AE;
+            --slate: #4A4A4A;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-padding-top: 130px;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-gray);
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 95px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 6%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+        }
+
+        .logo-link {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+            outline: none;
+        }
+
+        .logo-image {
+            height: 275px;
+            width: auto;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+            transition: transform 0.3s ease;
+            margin: -100px 0;
+        }
+
+        .logo-link:hover .logo-image {
+            transform: scale(1.02);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration:
