@@ -116,10 +116,17 @@
             background: none;
             border: none;
             padding: 0;
+            margin: 0;
             z-index: 1100;
             font-size: 1.6rem;
             color: var(--slate);
             line-height: 1;
+        }
+
+        /* Keeps the generic button:hover style (Submit button) from turning the menu icon black on tap */
+        .hamburger:hover,
+        .hamburger:active {
+            background: none;
         }
 
         /* MOBILE DROPDOWN MENU */
@@ -225,7 +232,10 @@
             transition: transform 0.3s ease;
         }
 
-        .service-card:hover { transform: translateY(-5px); }
+        /* Hover lift only on devices with a real mouse/trackpad, so cards don't pop up while scrolling on a phone */
+        @media (hover: hover) and (pointer: fine) {
+            .service-card:hover { transform: translateY(-5px); }
+        }
 
         .service-card h3 {
             font-family: 'Crimson Pro', serif;
@@ -271,7 +281,9 @@
             transition: transform 0.3s ease;
         }
 
-        .work-item img:hover { transform: scale(1.02); }
+        @media (hover: hover) and (pointer: fine) {
+            .work-item img:hover { transform: scale(1.02); }
+        }
 
         .work-item strong {
             display: block;
